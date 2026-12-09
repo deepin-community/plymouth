@@ -1,8 +1,15 @@
+plymouth (24.004.60-2deepin9) unstable; urgency=medium
+
+  * Add error handling for plymouth --get-splash-plugin-path in the
+    initramfs hook. Fall back to the multiarch plugin directory when the
+    query fails so update-initramfs can continue (PMS: BUG-383675).
+
+ -- wangxinpeng <wangxinpeng@uniontech.com>  Wed, 09 Dec 2026 13:50:17 +0800
+
 plymouth (24.004.60-2deepin8) unstable; urgency=medium
 
   * Stop the 60 Hz frame timeout when freeing the splash, fixing a
     use-after-free crash on the retain-splash quit path.
-  * fix: add error handling for plymouth --get-splash-plugin-path in hook
 
  -- xinpeng.wang <wangxinpeng@uniontech.com>  Tue, 08 Dec 2026 20:22:27 +0800
 
