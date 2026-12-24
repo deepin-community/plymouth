@@ -12,3 +12,4 @@ uniontech-retry-when-open-drm-failed.patch
 0001-Fix-script-Ensure-Window.GetX-Y-returns-0-for-correc.patch
 uniontech-plymouth-dconfig-theme.patch
 0001-ply-boot-splash-Stop-frame-updates-when-freeing-splash.patch
+0001-ply-keyboard-Fix-hang-on-read-of-incomplete-terminal-control-sequence.patch
